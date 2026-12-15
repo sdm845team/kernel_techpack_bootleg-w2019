@@ -1,0 +1,2 @@
+# SPDX-License-Identifier: GPL-2.0-only
+source "techpack/bootleg-w2019/touchscreen/focaltech_touch/Kconfig"

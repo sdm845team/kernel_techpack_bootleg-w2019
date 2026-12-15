@@ -1,0 +1,7 @@
+config BOOTLEG_W2019_FLIP
+	bool "Dual-panel flip (hall sensor, DSI lane mux, backlight select)"
+	depends on FB_MSM_MDSS
+	default y
+	help
+	  Switches between the outer and inner panel when the flip is
+	  closed or opened, and reports the flip as SW_LID.

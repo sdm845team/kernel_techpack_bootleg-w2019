@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: GPL-2.0-only
+menu "Bootleg SM-W2019 (MSM8917 QRD SKU5 flip clone)"
+	depends on ARCH_MSM8917
+
+config MACH_BOOTLEG_W2019
+	bool "Support for the bootleg SM-W2019 flip phone"
+	help
+	  Board drivers and device tree for the Chinese SM-W2019 clone
+	  (MSM8917 + PMI8937, two DSI panels behind a hall-driven mux).
+
+if MACH_BOOTLEG_W2019
+
+source "techpack/bootleg-w2019/display/Kconfig"
+source "techpack/bootleg-w2019/touchscreen/Kconfig"
+source "techpack/bootleg-w2019/fingerprint/Kconfig"
+source "techpack/bootleg-w2019/typec/Kconfig"
+
+endif # MACH_BOOTLEG_W2019
+
+endmenu

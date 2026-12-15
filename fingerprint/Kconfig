@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-2.0-only
+config FINGERPRINT_CHIPSAILING_W2019
+	tristate "ChipSailing fingerprint sensor (/dev/cs_spi)"
+	depends on SPI && INPUT
+	default y
+	help
+	  SPI interface for the ChipSailing sensor of the bootleg SM-W2019,
+	  used by the vendor REE fingerprint HAL (libfp_hal.so).

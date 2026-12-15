@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: GPL-2.0-only
+config TOUCHSCREEN_FTS_W2019
+	bool "FocalTech FT5446 pair (bootleg SM-W2019)"
+	depends on INPUT_TOUCHSCREEN && I2C && !TOUCHSCREEN_FTS
+	default y
+	help
+	  Two FT5446 touch panels, one per screen, sharing one I2C address
+	  behind a select GPIO. The panel follows the flip state.

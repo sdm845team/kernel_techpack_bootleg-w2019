@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: GPL-2.0-only
+config TYPEC_WUSB3801_W2019
+	tristate "WillSemi WUSB3801 Type-C CC controller"
+	depends on I2C && EXTCON
+	default y
+	help
+	  Type-C port controller of the bootleg SM-W2019. Reports USB host
+	  mode to phy-msm-usb through extcon and handles the analog audio
+	  accessory switch.
